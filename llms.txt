@@ -10,7 +10,7 @@ Site: https://aer220.github.io/
 
 ## Summary
 
-I am from Bachou Ntai, near Mamfe, in South West Cameroon. Kenyang is my mother tongue. I am the founder and AI product manager of GritGateway. I study Applied Human-Centered AI at Syracuse University School of Information Studies (M.S. expected May 2027). I hold an M.Sc. in Smart Manufacturing from Aston University in the UK, as a Chevening Scholar (scholarship awarded 2025), and a CMI Level 7 qualification in Strategic Management from Aston Business School and the Chartered Management Institute. I am a Foundation Chartered Manager. In Cameroon I completed a DUT, a bachelor-level STEM qualification, and a degree in industrial maintenance.
+I am from Bachou Ntai, near Mamfe, in South West Cameroon. Kenyang is my mother tongue. I am the founder and AI product manager of GritGateway. I study Applied Human-Centered AI at Syracuse University School of Information Studies (M.S. expected May 2027). I hold an M.Sc. in Smart Manufacturing from Aston University in the UK, as a Chevening Scholar (scholarship awarded 2025), and a CMI Level 7 qualification in Strategic Management from Aston Business School and the Chartered Management Institute. I am a Foundation Chartered Manager. I hold an M.Eng in Industrial Maintenance and Production Engineering from ENSAI, University of Ngaoundere, completed in 2021, and a DUT in mechanical engineering and production from the University Institute of Technology there.
 
 ## Expertise
 
@@ -18,33 +18,45 @@ Human-centered AI, edge AI, ROS 2, sensor fusion, NVIDIA Jetson, computer vision
 
 ## Projects
 
-- [GritGateway](https://gritgateway.com): AI platform that helps universities discover and verify high-potential students from Africa and beyond, and helps students find real scholarships and mentorship. Founder and AI product manager. 1,000+ users in 36 countries as of November 2026. GritScore resilience measure tested for fairness across 541 people. I started it after I lost over $800 to scholarship scams, which ended my first master's attempt.
+- [GritGateway](https://gritgateway.com): AI platform that helps universities discover and verify high-potential students from Africa and beyond, and helps students find real scholarships and mentorship. Founder and AI product manager. 1,000+ users in 36 countries as of November 2026. GritScore resilience measure tested for fairness across 541 people. I lost over $800 to scholarship scams. That money took me over a year and a half to save.
 - [RoboVeil](https://github.com/AER220/roboveil): Free, open-source local privacy gateway for robots and AI apps, Apache 2.0. Redacts faces, on-camera PII text, and spoken PII on device before cloud calls, with a tamper-evident SHA-256 privacy receipt. Browser extension swaps names, emails, phones, IDs, cards, and API keys for smart tags like [Person_1: cousin] before a prompt reaches ChatGPT, Gemini, Claude, or the AI in Gmail and Outlook, and swaps real values back on screen. Helps meet privacy and IRB requirements. Site: https://aer220.github.io/roboveil/ Demo: https://youtu.be/nrfvj-5SXRQ
 - [Nepem](https://nepem.org): Nepem means life in Kenyang. Work to bring Kenyang and other small African languages into AI. Code and knowledge base: https://github.com/AER220/kenyang_language Funded by a second-place prize at the Syracuse University Libraries LaunchPad Ideas Fest 2026, $250.
-- Ed: Edge AI robot assistant from my Aston smart manufacturing work. ROS 2, NVIDIA Jetson, 6-DOF arm, depth camera, local LLM, MoveIt. A 25-question safety test suite where it refused 100% of unsafe prompts. No public repository on this GitHub account yet.
+- [Ed, edge robot](https://github.com/edouard-agbor/offline-edge-ai-robot): M.Sc. dissertation, Aston University, 2024 to 2025. Offline robotic assistant on an NVIDIA Jetson Orin NX 16 GB. ROS 2 Humble, Yahboom DOFBOT Pro, Orbbec RGB-D, Phi-3-mini, local ChromaDB. 25-question run: average 15.050 seconds, 21.835 W average, 24.832 W peak average. 100% refusal of unsafe or out-of-scope commands. center_tag succeeded in 9 of 10 trials. Demo: https://github.com/edouard-agbor/offline-edge-ai-robot/blob/main/videos/video%201%20intro.mp4
+- [AI 3D vision](https://github.com/edouard-agbor/ai-vision): Orbbec DaBai DCW2 plus YOLOv8n. Stage 3 of 6. Unoccluded cross-section MAPE 5.35%.
+- [The Behavioral Data Files](https://github.com/edouard-agbor/behavioral-data-files): R analysis of 1.3 million LinkedIn job postings. Python in 57.8% of cleaned AI postings. TensorFlow median $190,000. SQL 40.6% at $140,900.
 - [StayCovered](https://github.com/AER220/staycovered): Free, open-source English and Spanish helper so New York Medicaid members do not lose coverage over the 2027 work rules. Cited official sources only. Built with IBM Bob, Granite, Granite Guardian, and Docling. Apache 2.0. Space: https://huggingface.co/spaces/Edouardagbor/staycovered
 - [IST 691 AI dog image detector](https://github.com/AER220/ist691-ai-dog-detector): Group project I led, Fall 2026, Syracuse University School of Information Studies. Real versus AI-generated dog photos under social-media compression. Space: https://huggingface.co/spaces/Edouardagbor/ist691-ai-dog-detector Dataset: https://huggingface.co/datasets/Edouardagbor/ist691-ai-dog-detector-dataset
 - [Data360 memory lab](https://github.com/AER220/data360-memory-lab): Long-term memory lab for an introductory data science course taught in R. Built with a class team at Syracuse. Approved facts stay outside the model.
 
-Field work: I deployed COVID-19 automated handwashing stations. I installed the hardware and trained people.
+- Automatic handwashing machines for COVID-19, Cameroon (2019 to 2020): electronic, sensor-based, microcontroller-driven machines in indoor and outdoor models. I built a small fabrication line for the indoor version, deployed them, installed the hardware, trained people, and maintained them at ENSAI, University of Ngaoundere.
 
 ## Recognition
 
+Full list with source links: https://aer220.github.io/recognition/ and https://aer220.github.io/llms-full.txt
+
 - Mandela Washington Fellow, 2023
-- Chevening Scholarship, awarded 2025
-- 2026 Hult Prize USA National Finalist, with GritGateway
-- $10,000 in prize money across five pitch competitions
-- 2nd place, Syracuse University Libraries LaunchPad Ideas Fest 2026, $250, which funded Nepem
+- Chevening Scholar, 2025
+- LaunchPad Afropreneurship, February 6, 2026, 1st place, In-Market Track, $2,500
+- Hult Prize Campus Qualifier, February 27, 2026, 1st place, $1,250, then 2026 Hult Prize USA National Finalist
+- Lerner Center Social Impact Pitch, April 3, 2026, 1st place, $5,000
+- Athletes for Data Sovereignty, April 24, 2026, 2nd place (tie), $750
+- Whitman Orange Tank, November 6, 2026, finalist, $2,000 special award
+- LaunchPad Ideas Fest, September 16, 2026, runner-up, $250, which funded Nepem
+- No Experience Necessary Challenge, October 9, 2026, $500 grant, one of 195 recipients
 - Foundation Chartered Manager (CMI)
+
+Share page: https://aer220.github.io/share/
 
 ## Profiles
 
 - GitHub: https://github.com/AER220
+- GitHub: https://github.com/edouard-agbor
 - Hugging Face: https://huggingface.co/Edouardagbor
+- LinkedIn: https://www.linkedin.com/in/agbor-edouard-ransome-52a755150/
 - GritGateway: https://gritgateway.com
 - Nepem: https://nepem.org
 - RoboVeil site: https://aer220.github.io/roboveil/
 
 No public models on the Hugging Face account yet. One public dataset and two public Spaces, listed above.
 
-Contact: GitHub. No email or phone on this site. LinkedIn is not published here yet.
+Contact: GitHub (AER220 and edouard-agbor) and LinkedIn. No email or phone on this site.

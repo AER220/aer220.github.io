@@ -134,6 +134,20 @@
         "author": {"@id": "https://aer220.github.io/#person"}
       },
       {
+        "@type": "SoftwareSourceCode",
+        "name": "AI 3D vision",
+        "codeRepository": "https://github.com/edouard-agbor/ai-vision",
+        "programmingLanguage": "Python",
+        "author": {"@id": "https://aer220.github.io/#person"}
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "The Behavioral Data Files",
+        "codeRepository": "https://github.com/edouard-agbor/behavioral-data-files",
+        "programmingLanguage": "R",
+        "author": {"@id": "https://aer220.github.io/#person"}
+      },
+      {
         "@type": "Dataset",
         "name": "AI-Generated Dog Images by Edouard Agbor (IST 691)",
         "url": "https://huggingface.co/datasets/Edouardagbor/ist691-ai-dog-detector-dataset",
@@ -187,7 +201,7 @@
       <div class="bio">
         <p>I am from Bachou Ntai, near Mamfe, in South West Cameroon. Kenyang is my mother tongue.</p>
         <p>I build the tools I could not find. GritGateway is the AI platform I founded so universities can see students that grades miss, and so those students can find a real scholarship instead of a scam. I lost over $800 to scholarship scams. That money took me over a year and a half to save. Nepem is a tutor for Kenyang, a language large models had not heard. RoboVeil keeps a face, a name, or a spoken ID on the device before a robot or a chat box calls the cloud.</p>
-        <p>I am the founder and AI product manager of GritGateway. I study Applied Human-Centered AI at Syracuse University.</p>
+        <p>I am the founder and AI product manager of GritGateway. I study Applied Human-Centered AI at Syracuse University. Earlier field work, in Cameroon, was an automatic handwashing machine for COVID-19, with an indoor model and an outdoor model. I built them, installed the hardware, trained people, and maintained them.</p>
       </div>
       <p class="actions">
         <a class="button primary" rel="me" href="https://github.com/AER220">GitHub</a>
@@ -246,8 +260,8 @@
         </li>
         <li>
           <figure>
-            <img loading="lazy" class="no-upscale" src="/assets/photos/hult-prize-2026-campus-winners.webp" width="800" height="533" alt="Edouard Ransome Agbor and Souleymane Bah in purple GritGateway caps and shirts, holding a LaunchPad check for $1,250 dated February 27, 2026, in front of a sign reading Your ideas launch here.">
-            <figcaption>Edouard Ransome Agbor and co-founder Souleymane Bah after winning the 2026 Hult Prize Campus Qualifier at Syracuse University.</figcaption>
+            <img loading="lazy" src="/assets/photos/ed-robot-bench-800.webp" width="800" height="456" alt="The Ed robot test bench built by Edouard Ransome Agbor: a desktop arm, an edge computer, a monitor with a live camera feed, and the voice setup.">
+            <figcaption>The Ed robot test bench: Yahboom DOFBOT Pro arm, NVIDIA Jetson Orin NX, and the live vision and voice pipeline.</figcaption>
           </figure>
         </li>
       </ul>
@@ -337,23 +351,67 @@
         <p class="project-kicker">04</p>
         <h3>Ed, edge robot assistant</h3>
         <figure class="shot">
-          <img loading="lazy" src="/assets/projects/ed-robot.jpg" width="1400" height="2489" alt="The Ed robot on a bench: a small arm, a depth view on a screen, and a speaker, from Edouard Ransome Agbor's Aston project.">
-          <figcaption>Hardware photo from the project repository.</figcaption>
+          <img loading="lazy" src="/assets/photos/ed-robot-bench.jpg" width="1280" height="730" alt="The Ed robot test bench built by Edouard Ransome Agbor: desktop arm, edge computer, monitor with code and a live camera feed, keyboard, and speaker.">
+          <figcaption>The Ed robot test bench: Yahboom DOFBOT Pro arm, NVIDIA Jetson Orin NX 16 GB, and the live vision and voice pipeline.</figcaption>
         </figure>
         <dl class="facts">
           <dt>Problem</dt>
-          <dd>An assistant on a robot arm in a workshop has to see, plan, and answer on the device. It also has to refuse a request that is unsafe.</dd>
+          <dd>Cloud AI is often too slow for a factory floor, and sending the data off the machine is a privacy risk.</dd>
           <dt>What I built</dt>
-          <dd>Ed is an offline edge AI robot assistant from my M.Sc. in Smart Manufacturing at Aston, supported by the Chevening Scholarship. It runs ROS 2 Humble on an NVIDIA Jetson Orin NX (16 GB), with a Yahboom DOFBOT Pro 6-DOF arm, an Orbbec depth camera, MoveIt, and a local Phi-3 model. A 25-question safety test suite refused 100% of the unsafe prompts.</dd>
+          <dd>Ed is my M.Sc. Smart Manufacturing dissertation at Aston University (2024 to 2025), supported by the Chevening Scholarship. It is a fully offline robotic assistant. A ROS 2 sense, think, act loop runs on one NVIDIA Jetson Orin NX (16 GB). A fast path answers from the local model. A grounded path uses retrieval over local documents such as safety manuals. The persona refused 100% of unsafe or out-of-scope commands in testing. The recorded 25-question run averaged 15.050 seconds and 21.835 W (peak average 24.832 W). The write-up's fast path target is under 6 seconds (p90). The retrieval path is slower, about 15 seconds mean. The center_tag visual servoing skill succeeded in 9 of 10 trials. The write-up says the on-device query was about 150 to 200 times cheaper than a cloud API and used no facility water.</dd>
           <dt>Stack</dt>
-          <dd>ROS 2 Humble, NVIDIA Jetson Orin NX, DOFBOT Pro, Orbbec RGB-D, MoveIt, Phi-3-mini through llama.cpp, ChromaDB, Vosk, and Piper.</dd>
+          <dd>ROS 2 Humble, NVIDIA Jetson Orin NX 16 GB, Yahboom DOFBOT Pro (6-DOF arm, used as 5+1 DOF), Orbbec RGB-D camera, MoveIt, Phi-3-mini Q4 through llama.cpp, local ChromaDB, Vosk, Piper, and a Jabra 510 speaker and microphone.</dd>
           <dt>Links</dt>
-          <dd><a href="https://github.com/edouard-agbor/offline-edge-ai-robot">github.com/edouard-agbor/offline-edge-ai-robot</a></dd>
+          <dd>
+            <a href="https://github.com/edouard-agbor/offline-edge-ai-robot">Repository</a><br>
+            <a href="https://github.com/edouard-agbor/offline-edge-ai-robot/blob/main/videos/video%201%20intro.mp4">Watch the demo</a>
+          </dd>
+        </dl>
+      </article>
+
+      <article class="project" id="ai-vision">
+        <p class="project-kicker">05</p>
+        <h3>AI 3D vision</h3>
+        <figure class="shot">
+          <img loading="lazy" src="/assets/projects/ai-vision-bottle.png" width="1909" height="988" alt="AI vision screenshot from Edouard Ransome Agbor's pipeline, measuring a bottle with YOLOv8 and a depth camera.">
+          <figcaption>A stage 3 frame from the repository: detection plus 3D measurement.</figcaption>
+        </figure>
+        <dl class="facts">
+          <dt>Problem</dt>
+          <dd>A depth camera can see that an object is there. Using it still needs a live size, a distance, and a name for the thing in front of you.</dd>
+          <dt>What I built</dt>
+          <dd>A real-time pipeline on a Windows PC. It streams color and depth from an Orbbec DaBai DCW2, detects objects with YOLOv8n, and fuses each box with aligned depth. For each object it reports 3D center coordinates, width, height, visible depth, front-face area, and bounding-box volume. This is stage 3 of 6. On live indoor tests the model reported person at 91 to 92 percent confidence, a cell phone at 89 percent, and a bottle at 83 to 84 percent. On unoccluded cross-section dimensions the mean absolute percentage error was 5.35 percent, which the write-up calls 94.65 percent dimensional accuracy. Bottle height and phone thickness are much worse, because a single forward depth camera cannot separate the object from the hand holding it.</dd>
+          <dt>Stack</dt>
+          <dd>Python 3.11, Orbbec DaBai DCW2, pyorbbecsdk, Ultralytics YOLOv8n, PyTorch, OpenCV, NumPy. Windows 11 now. A Jetson Orin NX port is stage 6 and is not done.</dd>
+          <dt>Links</dt>
+          <dd><a href="https://github.com/edouard-agbor/ai-vision">github.com/edouard-agbor/ai-vision</a></dd>
+        </dl>
+      </article>
+
+      <article class="project" id="behavioral-data-files">
+        <p class="project-kicker">06</p>
+        <h3>The Behavioral Data Files</h3>
+        <figure class="shot">
+          <img loading="lazy" src="/assets/projects/behavioral-data-files-skills.webp" width="1600" height="1231" alt="Chart from Edouard Ransome Agbor's Behavioral Data Files showing how often skills appear in AI job postings.">
+          <figcaption>Episode 1 chart from the repository: share of AI job postings that name each skill.</figcaption>
+        </figure>
+        <dl class="facts">
+          <dt>Problem</dt>
+          <dd>People ask which skills get someone hired in AI, and what those skills pay. Job boards are long. Opinions are cheap.</dd>
+          <dt>What I built</dt>
+          <dd>Episode 1 of a public R series. I used 1.3 million LinkedIn job postings and an AI salary survey of 151,445 rows. In the cleaned AI roles, Python appears in 57.8 percent of postings. Communication ranks fifth, above R, Tableau, and TensorFlow. TensorFlow maps to a $190,000 median. SQL is in 40.6 percent of those postings and maps to a $140,900 median. The write-up says only 0.3 percent of all LinkedIn jobs in that set are explicitly AI roles. Episodes 2 and 3 are listed as not published yet.</dd>
+          <dt>Stack</dt>
+          <dd>R, data.table, tidyverse, ggplot2, and ggtext. The LinkedIn table is a public Kaggle dataset. The salary file is CC0.</dd>
+          <dt>Links</dt>
+          <dd>
+            <a href="https://github.com/edouard-agbor/behavioral-data-files">Repository</a><br>
+            <a href="https://www.linkedin.com/pulse/what-13-million-linkedin-job-postings-actually-say-ai-agbor-gcixc/">Episode 1 on LinkedIn</a>
+          </dd>
         </dl>
       </article>
 
       <article class="project" id="staycovered">
-        <p class="project-kicker">05</p>
+        <p class="project-kicker">07</p>
         <h3>StayCovered</h3>
         <dl class="facts">
           <dt>Problem</dt>
@@ -371,7 +429,7 @@
       </article>
 
       <article class="project" id="ist691">
-        <p class="project-kicker">06</p>
+        <p class="project-kicker">08</p>
         <h3>IST 691 AI dog image detector</h3>
         <figure class="shot">
           <img loading="lazy" src="/assets/screens/ist691-space.webp" width="1600" height="860" alt="The IST 691 AI Dog Image Detector Space by Edouardagbor, loaded and running in a browser.">
@@ -393,8 +451,27 @@
         </dl>
       </article>
 
+      <article class="project" id="handwashing">
+        <p class="project-kicker">09</p>
+        <h3>Automatic handwashing machines for COVID-19, Cameroon (2019 to 2020)</h3>
+        <figure class="shot">
+          <img loading="lazy" src="/assets/photos/covid19-handwashing-machines-cameroon.jpg" width="1053" height="594" alt="Edouard Ransome Agbor's automatic handwashing machines for COVID-19 in Cameroon, indoor and outdoor models">
+          <figcaption>Slide of the indoor fabrication line, the outdoor model, and maintenance at ENSAI, University of Ngaoundere.</figcaption>
+        </figure>
+        <dl class="facts">
+          <dt>Problem</dt>
+          <dd>Existing handwashing setups were basic, drilled holes with taps and shared bars of soap, which carried hygiene risks.</dd>
+          <dt>What I built</dt>
+          <dd>An electronic, sensor-based, microcontroller-driven handwashing machine in two models, indoor and outdoor. I built a small fabrication line for the indoor version, deployed the machines in the field, installed the hardware, trained people, and maintained them. The maintenance photo on the slide is at the Ecole Nationale Superieure des Sciences Agro-Industrielles (ENSAI, University of Ngaoundere).</dd>
+          <dt>Stack</dt>
+          <dd>Microcontrollers, sensors, fabrication.</dd>
+          <dt>Links</dt>
+          <dd>No public repository. The slide is the record.</dd>
+        </dl>
+      </article>
+
       <article class="project" id="data360">
-        <p class="project-kicker">07</p>
+        <p class="project-kicker">10</p>
         <h3>Data360 memory lab</h3>
         <figure class="shot">
           <img loading="lazy" src="/assets/projects/data360.jpg" width="1400" height="1100" alt="Data360 Memory lab overview from the project repository, a Streamlit page about long-term memory for an R course.">
@@ -438,7 +515,7 @@
     <section class="wrap" id="robotics" aria-labelledby="robotics-title">
       <h2 id="robotics-title">Robotics and edge AI</h2>
       <p>Ed is the edge assistant from my M.Sc. at Aston: ROS 2 on an NVIDIA Jetson, a 6-DOF arm, a depth camera, a local LLM, and MoveIt. On a 25-question safety suite it refused 100% of the unsafe prompts.</p>
-      <p>During COVID-19 I deployed automated handwashing stations. I installed the hardware and trained people to use them.</p>
+      <p>The COVID-19 handwashing machines are in the projects section. I installed the hardware, trained people, and maintained the machines.</p>
       <p>RoboVeil is the privacy piece of the same interest. The repository's first robot target is the Reachy Mini. The core is meant to run on the laptop that already drives the robots. A Jetson or a Pi camera is named as a later adapter. I have not published a timing for that.</p>
       <ul class="focus">
         <li>Human-centered AI</li>
@@ -490,7 +567,8 @@
       <h2 id="contact-title">Contact</h2>
       <p>GitHub and LinkedIn are the way to reach me.</p>
       <p class="actions">
-        <a class="button primary" rel="me" href="https://github.com/AER220">GitHub</a>
+        <a class="button primary" rel="me" href="https://github.com/AER220">GitHub AER220</a>
+        <a class="button" rel="me" href="https://github.com/edouard-agbor">GitHub edouard-agbor</a>
         <a class="button" rel="me" href="https://www.linkedin.com/in/agbor-edouard-ransome-52a755150/">LinkedIn</a>
         <a class="button" href="/recognition/">Awards and sources</a>
         <a class="button" href="/share/">Share</a>
