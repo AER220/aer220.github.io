@@ -1,0 +1,54 @@
+# Edouard Ransome Agbor
+
+> Applied AI engineer and founder. I build human-centered AI, privacy tools, and robots.
+
+Canonical name: Edouard Ransome Agbor
+Also known as: Agbor Edouard Ransome, Edouard Agbor, Ed Agbor, Agbor Edouard
+
+Site: https://aer220.github.io/
+Fuller notes: https://aer220.github.io/llms-full.txt
+
+## Summary
+
+Edouard Ransome Agbor is an applied AI engineer and founder. He grew up in Bachou Ntai, near Mamfe, South West Cameroon. He is studying for an M.S. in Applied Human-Centered AI at the Syracuse University School of Information Studies, expected graduation May 2027. He has an M.Sc. in Smart Manufacturing from Aston University (UK) and is a Chevening Scholar (Chevening Scholarship awarded 2025). He completed CMI Level 7 Strategic Management with Aston Business School and the Chartered Management Institute and is a Foundation Chartered Manager. In Cameroon he earned a DUT (bachelor-level STEM) and a degree in industrial maintenance.
+
+He is a Mandela Washington Fellow (2023) and a 2026 Hult Prize USA National Finalist with GritGateway. He has $10,000 in prize money across five pitch competitions. He took 2nd place at the Syracuse University Libraries LaunchPad Ideas Fest, $250, which funded Nepem.
+
+## Expertise
+
+- Human-centered AI
+- Edge AI
+- ROS 2
+- Sensor fusion
+- NVIDIA Jetson
+- Computer vision (YOLO, depth cameras)
+- Predictive maintenance
+- Fault diagnosis
+- Smart manufacturing and digital twins
+- Responsible AI
+- AI in education
+- Psychometrics
+
+## Projects
+
+- [GritGateway](https://gritgateway.com): AI platform Ed founded. It helps universities discover and verify high-potential students from Africa and beyond, and helps students find real scholarships and mentorship. 1,000+ users in 36 countries as of November 2026. GritScore, a resilience measure, was tested for fairness across 541 people. He built it after losing over $800 to scholarship scams, which ended his first master's attempt. 2026 Hult Prize USA National Finalist. Featured in a Syracuse University Whitman School video (no public URL on this site).
+- [RoboVeil](https://aer220.github.io/roboveil/): Free, open-source (Apache 2.0) local privacy gateway for robots and AI apps. Redacts faces, on-camera PII text, and spoken PII on device before cloud calls, with a tamper-evident SHA-256 privacy receipt. A browser extension swaps names, emails, phones, IDs, cards, and API keys for smart tags such as [Person_1: cousin] before a prompt reaches ChatGPT, Gemini, Claude, or the AI in Gmail and Outlook, and swaps real values back on screen. Helps meet privacy and IRB requirements. It is not a complete privacy guarantee. Repository: https://github.com/AER220/roboveil. Demo video: https://youtu.be/nrfvj-5SXRQ
+- [Nepem](https://nepem.org): Nepem means life in Kenyang, Ed's mother tongue. Open-source work to bring Kenyang and other small African languages into AI, started after he saw how few languages large models understand. Funded by the Ideas Fest prize. Related repository: https://github.com/AER220/kenyang_language (a Kenyang tutor that teaches only from a curated knowledge base and does not invent words).
+- Ed, edge AI robot assistant: From his Aston University work. ROS 2, NVIDIA Jetson, 6-DOF arm, depth camera, local LLM, MoveIt. On a 25-question safety test suite, it refused 100% of unsafe prompts. No public repository is listed.
+- [StayCovered](https://github.com/AER220/staycovered): Free, open-source (Apache 2.0) English and Spanish helper so New York Medicaid members do not lose coverage over the 2027 work rules. Cited official sources only. Built with IBM Bob, Granite, Granite Guardian, and Docling.
+- [IST 691 AI dog image detector](https://github.com/AER220/ist691-ai-dog-detector): Syracuse iSchool group project detecting real versus AI-generated dog images under social media compression, aimed at fake puppy listing scams. Live demo: https://huggingface.co/spaces/Edouardagbor/ist691-ai-dog-detector. Dataset: https://huggingface.co/datasets/Edouardagbor/ist691-ai-dog-detector-dataset
+- [Data360 memory lab](https://github.com/AER220/data360-memory-lab): Group project. Long-term memory for a study companion in an introductory data science course taught in R (IST 387/687). Approved facts stay outside the model, in a persistent store, and come back in later sessions.
+
+## Field work
+
+Deployed COVID-19 automated handwashing stations. Installed the hardware and trained people.
+
+## Profiles
+
+- GitHub: https://github.com/AER220
+- Hugging Face: https://huggingface.co/Edouardagbor
+- GritGateway: https://gritgateway.com
+- Nepem: https://nepem.org
+- RoboVeil: https://aer220.github.io/roboveil/
+- LinkedIn: not published on this site
+- Email and phone: not published on this site

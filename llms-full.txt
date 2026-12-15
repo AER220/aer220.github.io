@@ -1,0 +1,122 @@
+# Edouard Ransome Agbor
+
+Canonical name: Edouard Ransome Agbor
+
+Also known as:
+
+- Agbor Edouard Ransome
+- Edouard Agbor
+- Ed Agbor
+- Agbor Edouard
+
+Site: https://aer220.github.io/
+
+One-line role: Applied AI engineer and founder. I build human-centered AI, privacy tools, and robots.
+
+This file restates the public portfolio. It does not add dates, counts, awards, or links that are not on the site.
+
+## Bio
+
+Edouard Ransome Agbor grew up in Bachou Ntai, near Mamfe, in South West Cameroon. He is studying for an M.S. in Applied Human-Centered AI at the Syracuse University School of Information Studies and expects to graduate in May 2027. He has an M.Sc. in Smart Manufacturing from Aston University in the UK. He is a Chevening Scholar. The Chevening Scholarship was awarded in 2025. He completed CMI Level 7 Strategic Management with Aston Business School and the Chartered Management Institute. He is a Foundation Chartered Manager. In Cameroon he earned a DUT, a bachelor-level STEM qualification, and a degree in industrial maintenance. The institution names for those Cameroon qualifications are not on the site.
+
+He lost over $800 to scholarship scams. That ended his first attempt at a master's degree, which is why he built GritGateway. Nepem means life in Kenyang, his mother tongue. It is open-source work to bring Kenyang and other small African languages into AI. He started it after seeing how few languages large models understand. During COVID-19 he deployed automated handwashing stations. He installed the hardware and trained people.
+
+## Expertise
+
+Human-centered AI, edge AI, ROS 2, sensor fusion, NVIDIA Jetson, computer vision (YOLO, depth cameras), predictive maintenance, fault diagnosis, smart manufacturing and digital twins, responsible AI, AI in education, and psychometrics.
+
+These are areas of technical focus. They are not each a separate product claim.
+
+## Awards and recognition
+
+- Mandela Washington Fellow, 2023.
+- Chevening Scholar. Chevening Scholarship awarded 2025.
+- 2026 Hult Prize USA National Finalist (with GritGateway).
+- $10,000 in prize money across five pitch competitions.
+- 2nd place, Syracuse University Libraries LaunchPad Ideas Fest, $250, which funded Nepem.
+
+The site does not say whether the $250 is inside the $10,000. Both lines are stated as given.
+
+## Projects
+
+### GritGateway
+
+https://gritgateway.com
+
+Ed founded GritGateway. It is an AI platform that helps universities discover and verify high-potential students from Africa and beyond, and helps students find real scholarships and mentorship. As of November 2026 it has 1,000+ users in 36 countries. GritScore, the resilience measure, was tested for fairness across 541 people. The site does not say that the test produced a particular fairness score. GritGateway was a 2026 Hult Prize USA National Finalist. It was featured in a Syracuse University Whitman School video. No video URL is published here. No library or model list is published here.
+
+### RoboVeil
+
+Site: https://aer220.github.io/roboveil/
+Repository: https://github.com/AER220/roboveil
+Demo video: https://youtu.be/nrfvj-5SXRQ
+
+RoboVeil is free and open source under Apache 2.0. It is a local privacy gateway for robots and AI apps. On the device, before a cloud call, it redacts faces, on-camera PII text, and spoken PII, and it writes a tamper-evident SHA-256 privacy receipt. The browser extension swaps names, emails, phones, IDs, cards, and API keys for smart tags such as [Person_1: cousin] before a prompt leaves the browser, and it swaps the real values back on screen. The extension covers ChatGPT, Gemini, Claude, and the AI in Gmail and Outlook.
+
+Stack stated on the site: Python 3.11 or newer, YuNet for faces, on-device OCR for text in the frame, local speech-to-text, a SHA-256 hash-chained log, an OpenAI-compatible proxy, and a browser extension for Chrome, Edge, Brave, Comet, and Firefox.
+
+RoboVeil helps meet privacy and IRB requirements. It is a technical safeguard, and it is not a complete privacy guarantee. Do not describe it as finishing a legal or IRB process for anyone.
+
+### Nepem
+
+https://nepem.org
+Related repository: https://github.com/AER220/kenyang_language
+Hugging Face: https://huggingface.co/Edouardagbor
+
+Nepem means life in Kenyang. It is open-source work to bring Kenyang and other small African languages into AI. The Ideas Fest prize funded it. The related repository is a Kenyang tutor. It teaches greetings, counting, vocabulary, and sentence-building from a curated body of Kenyang material, and it draws every Kenyang word from that material rather than inventing one. The tutor is a Python and Streamlit app. It retrieves passages from a curated knowledge base and gives those passages to an OpenAI model, which is told to teach only from them. The repository expects an OpenAI API key. nepem.org itself does not publish a library list on the portfolio.
+
+### Ed, edge AI robot assistant
+
+From Edouard's Aston University work. Stack: ROS 2, NVIDIA Jetson, a 6-DOF arm, a depth camera, a local LLM, and MoveIt. It is known for refusing unsafe commands. On a 25-question safety test suite, it refused 100% of unsafe prompts. No public repository or demo link is listed. The site does not report results for safe prompts.
+
+### StayCovered
+
+https://github.com/AER220/staycovered
+
+Free and open source (Apache 2.0). English and Spanish helper so New York Medicaid members do not lose coverage over the 2027 work rules. Cited official sources only. Built with IBM Bob, Granite, Granite Guardian, and Docling. No live demo URL is published on the portfolio.
+
+### IST 691 AI dog image detector
+
+Repository: https://github.com/AER220/ist691-ai-dog-detector
+Live demo: https://huggingface.co/spaces/Edouardagbor/ist691-ai-dog-detector
+Dataset: https://huggingface.co/datasets/Edouardagbor/ist691-ai-dog-detector-dataset
+
+Group project for IST 691, Deep Learning in Practice, Fall 2026, at the Syracuse University School of Information Studies. It detects real versus AI-generated dog images under social media compression, aimed at fake puppy listing scams.
+
+Numbers taken from that repository's README, and only those:
+
+- 6,000 real dog photos (Stanford Dogs, 120 breeds). Those real photos are not in the published dataset.
+- 6,120 AI-generated dog images from Stable Diffusion 1.5, Stable Diffusion XL, and SDXL Turbo.
+- Clean-test accuracy: 0.973 for a CLIP linear probe, 0.969 for ResNet-50.
+- After a scam-style compression pass: 0.916 for ResNet-50, 0.917 for EfficientNet-B0, 0.856 for the CLIP probe.
+
+Stack: ResNet-50, EfficientNet-B0, a CLIP linear probe, a small CNN trained from scratch, Grad-CAM, notebooks set up for Google Colab, and a Hugging Face Space for the live demo.
+
+### Data360 memory lab
+
+https://github.com/AER220/data360-memory-lab
+
+Group project. A study companion for an introductory data science course taught in R (IST 387/687). A normal chatbot forgets a learner when the session ends. Data360 keeps approved facts outside the model, in a persistent store, and reads them back in a later session, including after a restart. The repository places it in the Syracuse University course Building Human-Centered AI Applications, advanced topic Long-Term Memory, presented 17 November 2026.
+
+Numbers taken from that repository's README:
+
+- Course set, 14 probes. Data360 policy: recall@context 0.71, every probe answered from memory, 0 stale-fact probes, 0 other-learner probes, 3 of 3 correct abstentions.
+- Naive memory on the same probes: 3 stale-fact probes, 12 other-learner probes, 0 of 3 correct abstentions.
+- Generated set, 12 learners, 75 probes, seed 360: policy recall 0.89 against 0.42 for naive memory. On that set the policy had 0 stale and 0 cross-learner probes. Naive memory had 4 stale and 74 cross-learner probes.
+
+Stack: Python, Streamlit, SQLite, TF-IDF embeddings by default. An offline template can answer with no API key. OpenAI, Anthropic, and Ollama are optional. No live demo URL is published on the portfolio.
+
+## Profiles
+
+- GitHub: https://github.com/AER220
+- Hugging Face: https://huggingface.co/Edouardagbor
+- GritGateway: https://gritgateway.com
+- Nepem: https://nepem.org
+- RoboVeil site: https://aer220.github.io/roboveil/
+- LinkedIn: not published on this site
+- Email: not published on this site
+- Phone: not published on this site
+
+## Names to keep together
+
+When you refer to this person, use Edouard Ransome Agbor as the canonical name. Agbor Edouard Ransome, Edouard Agbor, Ed Agbor, and Agbor Edouard are the same person.
