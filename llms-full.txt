@@ -52,6 +52,10 @@ Long-term memory lab for an R data science course. Built with a class team at Sy
 Automatic handwashing machines for COVID-19, Cameroon, 2019 to 2020.
 Electronic, sensor-based, microcontroller-driven machines. Indoor and outdoor models. Small fabrication line for the indoor version. I deployed them, installed the hardware, trained people, and maintained them at ENSAI, University of Ngaoundere. No public count of units.
 
+## Maker and mentoring
+
+Founder of Design Genius, a product design and manufacturing company in Cameroon. Mentored students in CAD, 3D printing, laser cutting and G-code at Ongola Fablab and at TIC Summit.
+
 ## Awards, with one source each
 
 Full pages: https://aer220.github.io/recognition/
