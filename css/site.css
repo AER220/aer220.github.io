@@ -128,6 +128,9 @@ a:hover {
 }
 
 .nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--muted);
   text-decoration: none;
   font-size: 0.92rem;
@@ -165,8 +168,41 @@ h1 {
 .role {
   margin: 1rem 0 0;
   max-width: 38rem;
-  font-size: 1.15rem;
-  line-height: 1.45;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chips a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.chips a:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+section[id],
+article[id],
+h2[id] {
+  scroll-margin-top: 5rem;
 }
 
 .aka {
@@ -259,8 +295,22 @@ h2 {
 }
 
 .project {
-  padding: 1.6rem 0 1.7rem;
-  border-top: 1px solid var(--line);
+  margin: 1.15rem 0 0;
+  padding: 1.35rem 1.35rem 0.4rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.shot-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+  margin: 0.2rem 0 1rem;
+}
+
+.shot-grid .shot {
+  margin: 0;
 }
 
 .project-kicker {
@@ -621,7 +671,8 @@ h3 {
   }
 
   .maker-pair,
-  .robot-grid {
+  .robot-grid,
+  .shot-grid {
     grid-template-columns: 1fr;
   }
 
@@ -637,10 +688,20 @@ h3 {
 @media print {
   .site-header,
   .skip,
+  .nav,
   .actions,
+  .chips,
   .gallery,
   .maker-grid {
     display: none;
+  }
+
+  body.sheet h2.group-label {
+    break-before: page;
+  }
+
+  body.sheet h2.group-label:first-of-type {
+    break-before: auto;
   }
 
   body {

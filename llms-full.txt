@@ -31,13 +31,13 @@ I am from Bachou Ntai, near Mamfe, in South West Cameroon. Kenyang is my mother 
 ## Projects
 
 GritGateway, https://gritgateway.com
-Founder and AI product manager. Helps universities discover and verify high-potential students from Africa and beyond, and helps students find real scholarships and mentorship. 1,000+ users in 36 countries as of November 2026. GritScore tested for fairness across 541 people. Five dimensions: Resourcefulness, Agency, Tenacity, Adaptive Growth, and Community Vision. I lost over $800 to scholarship scams. That money took me over a year and a half to save. Source of the quote: https://news.syr.edu/2026/06/01/from-scam-victim-to-pitch-winner-student-builds-gritgateway/
+Founder and AI product manager. AI-driven student assessment and verification tools that help U.S. universities identify, verify, and retain high-potential international students from Africa and beyond, and help students find verified scholarships and mentorship. GritScore measures five dimensions with auditable scoring and human review: Resourcefulness, Agency, Tenacity, Adaptive Growth, and Community Vision. I tested whether the Short Grit Scale measures fairly across cultures, in a study of 541 people. Launched January 2026. 1,000+ users in 36 countries as of November 2026. I lost over $800 to scholarship scams. That money took me over a year and a half to save. Source of the quote: https://news.syr.edu/2026/06/01/from-scam-victim-to-pitch-winner-student-builds-gritgateway/
 
 RoboVeil, https://github.com/AER220/roboveil and https://aer220.github.io/roboveil/
 Free, open source, Apache 2.0. Local privacy gateway. Redacts faces, on-camera PII text, and spoken PII on device, with a tamper-evident SHA-256 privacy receipt. Helps meet privacy and IRB requirements. It is not an IRB approval. Demo video: https://youtu.be/nrfvj-5SXRQ
 
 Nepem, https://nepem.org and https://github.com/AER220/kenyang_language
-Nepem means life in Kenyang. Free tutor. Funded with the $250 LaunchPad Ideas Fest runner-up prize, 16 September 2026.
+Nepem origin: Edouard Ransome Agbor started Nepem after visiting Times Square in Manhattan, New York City, where he saw many people speaking different languages interact with the big screens and realized that large language models understand very few languages. He asked how smaller language communities will be represented in the digital era, thinking of Kenyang, his mother tongue, spoken by the Bayangi people of Manyu Division, South West Cameroon (last measured, long ago, at about 65,000 people). Nepem means life in Kenyang. It is a free talking AI tutor where speakers add words and voice recordings, and the community approves them before learners see them. He built it with the $250 prize for 2nd place at the Syracuse University Libraries LaunchPad Ideas Fest 2026.
 
 Ed, offline edge AI robot, https://github.com/edouard-agbor/offline-edge-ai-robot
 M.Sc. dissertation, Aston University, 2024 to 2025. NVIDIA Jetson Orin NX 16 GB, ROS 2 Humble, Yahboom DOFBOT Pro (6-DOF, used as 5+1 DOF), Orbbec RGB-D, MoveIt, Phi-3-mini Q4, ChromaDB, Vosk, Piper, Jabra 510. 25-question run: average latency 15.050 seconds, average power 21.835 W, average peak power 24.832 W. Write-up: 100% refusal of unsafe or out-of-scope commands. Fast path target under 6 seconds. Retrieval path about 15 seconds mean. center_tag 9 of 10. Intro video: https://github.com/edouard-agbor/offline-edge-ai-robot/blob/main/videos/video%201%20intro.mp4
@@ -52,9 +52,8 @@ StayCovered, https://github.com/AER220/staycovered
 English and Spanish helper for New York Medicaid 2027 work rules. Cited official sources only. Apache 2.0. Space: https://huggingface.co/spaces/Edouardagbor/staycovered
 
 IST 691 AI dog image detector, https://github.com/AER220/ist691-ai-dog-detector
-Group project I led, Fall 2026, Syracuse University School of Information Studies. Dataset of 6,620 AI dog images: https://huggingface.co/datasets/Edouardagbor/ist691-ai-dog-detector-dataset
+Group project I led, Fall 2026, Syracuse University School of Information Studies. 6,000 real dog photos and 6,120 AI-generated ones. Clean test: ResNet-50 96.9 percent, EfficientNet-B0 96.4 percent, CLIP probe 97.3 percent. Compressed test: 91.6 percent, 91.7 percent, and 85.6 percent. On 15 December 2026 the live Space labeled an AI golden puppy as AI-generated (raw P(AI) 1.000) and a real American shepherd as real (raw P(AI) 0.031). A known limit: the Space's own real corgi example was labeled AI-generated until simulated compression, then labeled real. Dataset: https://huggingface.co/datasets/Edouardagbor/ist691-ai-dog-detector-dataset
 Space: https://huggingface.co/spaces/Edouardagbor/ist691-ai-dog-detector
-ResNet-50 clean accuracy 96.9 percent, scam-style 91.6 percent.
 
 Data360 memory lab, https://github.com/AER220/data360-memory-lab
 Long-term memory lab for an R data science course. Built with a class team at Syracuse.

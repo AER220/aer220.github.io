@@ -38,8 +38,8 @@
         "url": "https://aer220.github.io/",
         "image": "https://aer220.github.io/assets/photos/white-house-balcony-ed.jpg",
         "jobTitle": ["Applied AI engineer", "AI product manager", "Founder"],
-        "description": "Applied AI engineer, AI product manager and founder. I build human-centered AI, privacy tools, and robots.",
-        "worksFor": {"@type": "Organization", "name": "GritGateway", "url": "https://gritgateway.com"},
+        "description": "Applied AI engineer, AI product manager and founder of GritGateway, building AI-driven student assessment and verification tools, privacy tools, and robots.",
+        "worksFor": {"@id": "https://gritgateway.com/#organization"},
         "affiliation": {"@id": "https://aer220.github.io/#design-genius"},
         "alumniOf": [
           {"@type": "CollegeOrUniversity", "name": "Syracuse University"},
@@ -57,7 +57,7 @@
           "Whitman Orange Tank 2026 finalist",
           "Syracuse University Libraries LaunchPad Ideas Fest 2026 runner-up"
         ],
-        "knowsAbout": ["Human-centered AI", "Edge AI", "ROS 2", "Sensor fusion", "NVIDIA Jetson", "Computer vision", "YOLO", "Depth cameras", "Predictive maintenance", "Fault diagnosis", "Smart manufacturing", "Digital twins", "Responsible AI", "AI in education", "Psychometrics"],
+        "knowsAbout": ["Human-centered AI", "Edge AI", "ROS 2", "Sensor fusion", "NVIDIA Jetson", "Computer vision", "YOLO", "Depth cameras", "Predictive maintenance", "Fault diagnosis", "Smart manufacturing", "Digital twins", "Responsible AI", "AI in education", "Psychometrics", "AI-driven student assessment", "Applicant verification", "Culturally fair measurement", "AI in admissions"],
         "sameAs": [
           "https://github.com/AER220",
           "https://github.com/edouard-agbor",
@@ -161,6 +161,16 @@
         "founder": {"@id": "https://aer220.github.io/#person"}
       },
       {
+        "@type": "Organization",
+        "@id": "https://gritgateway.com/#organization",
+        "name": "GritGateway",
+        "url": "https://gritgateway.com",
+        "founder": {"@id": "https://aer220.github.io/#person"},
+        "description": "AI-driven student assessment and verification tools that help U.S. universities identify, verify, and retain high-potential international students, including students from Africa and beyond. Its GritScore measures applicant potential across five dimensions with auditable scoring and human review.",
+        "areaServed": ["United States", "Africa"],
+        "knowsAbout": ["AI-driven student assessment", "Applicant verification", "Culturally fair measurement", "Psychometrics", "GritScore"]
+      },
+      {
         "@type": "WebSite",
         "@id": "https://aer220.github.io/#website",
         "url": "https://aer220.github.io/",
@@ -189,13 +199,21 @@
         "description": "Free, open-source local privacy gateway for robots and AI apps."
       },
       {
-        "@type": "SoftwareSourceCode",
+        "@type": "SoftwareApplication",
+        "@id": "https://nepem.org/#nepem",
         "name": "Nepem",
-        "codeRepository": "https://github.com/AER220/kenyang_language",
+        "alternateName": "Nɛpɛm",
         "url": "https://nepem.org",
-        "programmingLanguage": "Python",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "isAccessibleForFree": true,
+        "inLanguage": "en",
+        "author": {"@id": "https://aer220.github.io/#person"},
+        "creator": {"@id": "https://aer220.github.io/#person"},
+        "codeRepository": "https://github.com/AER220/kenyang_language",
         "license": "Apache-2.0",
-        "author": {"@id": "https://aer220.github.io/#person"}
+        "award": "Syracuse University Libraries LaunchPad Ideas Fest 2026, 2nd place, $250",
+        "description": "Nepem means life in Kenyang. A free talking AI tutor for Kenyang, the language of the Bayangi people of South West Cameroon, built by Edouard Ransome Agbor after seeing many languages spoken in Times Square and asking how smaller language communities will be represented in the digital era. Speakers add words and voice recordings, and the community approves them before learners see them."
       },
       {
         "@type": "SoftwareSourceCode",
@@ -273,7 +291,14 @@
       <div class="hero-top">
         <div>
           <h1 id="name">Edouard Ransome Agbor</h1>
-          <p class="role">Applied AI engineer, AI product manager and founder. I build human-centered AI, privacy tools, and robots.</p>
+          <p class="role">Applied AI engineer, AI product manager, and founder of GritGateway.</p>
+          <ul class="chips">
+            <li><a href="#gritgateway">1,000+ users in 36 countries</a></li>
+            <li><a href="#press">CRTV interview</a></li>
+            <li><a href="/recognition/#mandela">Mandela Washington Fellow</a></li>
+            <li><a href="/recognition/#chevening">Chevening Scholar</a></li>
+            <li><a href="/recognition/">2026 pitch awards</a></li>
+          </ul>
           <p class="aka">Also known as Agbor Edouard Ransome, Edouard Agbor, Ed Agbor, and Agbor Edouard.</p>
         </div>
         <figure class="hero-portrait">
@@ -286,7 +311,7 @@
       </div>
       <div class="bio">
         <p>I am from Bachou Ntai, near Mamfe, in South West Cameroon. Kenyang is my mother tongue.</p>
-        <p>I build the tools I could not find. GritGateway is the AI platform I founded so universities can see students that grades miss, and so those students can find a real scholarship instead of a scam. I lost over $800 to scholarship scams. That money took me over a year and a half to save. Nepem is a tutor for Kenyang, a language large models had not heard. RoboVeil keeps a face, a name, or a spoken ID on the device before a robot or a chat box calls the cloud.</p>
+        <p>I build the tools I could not find. I founded GritGateway so U.S. universities can identify, verify, and retain high-potential international students, from Africa and beyond, and so those students can find a real scholarship instead of a scam. I lost over $800 to scholarship scams. That money took me over a year and a half to save. Nepem is a tutor for Kenyang, a language large models had not heard. RoboVeil keeps a face, a name, or a spoken ID on the device before a robot or a chat box calls the cloud.</p>
         <p>I am the founder and AI product manager of GritGateway. I study Applied Human-Centered AI at Syracuse University. Earlier field work, in Cameroon, was an automatic handwashing machine for COVID-19, with an indoor model and an outdoor model. I built them, installed the hardware, trained people, and maintained them.</p>
       </div>
       <p class="actions">
@@ -372,28 +397,38 @@
 
     <section class="wrap" id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
-      <p class="section-lead">The screenshots below are pages I loaded in a browser, or photos from the project repos. StayCovered's Hugging Face Space was asleep, so that card has no screenshot.</p>
+      <p class="section-lead">The screenshots below are pages I loaded in a browser on 15 December 2026, or photos from the project repos.</p>
 
       <article class="project" id="gritgateway">
         <p class="project-kicker">01</p>
         <h3>GritGateway</h3>
-        <figure class="shot">
-          <img loading="lazy" src="/assets/photos/hult-prize-2026-pitch-gritgateway-closeup.webp" width="1800" height="1200" alt="Edouard Ransome Agbor, in a blue GritGateway cap and t-shirt, holding a microphone and a clicker while pitching GritGateway. Judges are blurred in the foreground.">
-          <figcaption>Pitching GritGateway at the 2026 Hult Prize Campus Qualifier, Syracuse University.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img loading="lazy" src="/assets/screens/gritgateway-home.webp" width="1600" height="1000" alt="GritGateway home page, loaded in a browser, with the line Grades Measure Performance, We Measure Grit.">
-          <figcaption>The public home page at gritgateway.com, as it loaded.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img loading="lazy" src="/assets/screens/gritgateway-ethics.webp" width="1600" height="1000" alt="GritGateway ethics page, loaded in a browser, titled Our Commitment to Fairness and Transparency.">
-          <figcaption>The public ethics page. The product app behind Log In is not shown here.</figcaption>
-        </figure>
+        <div class="shot-grid">
+          <figure class="shot">
+            <img loading="lazy" src="/assets/photos/hult-prize-2026-pitch-gritgateway-closeup.webp" width="1800" height="1200" alt="Edouard Ransome Agbor, in a blue GritGateway cap and t-shirt, holding a microphone and a clicker while pitching GritGateway. Judges are blurred in the foreground.">
+            <figcaption>Pitching GritGateway at the 2026 Hult Prize Campus Qualifier, Syracuse University.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img loading="lazy" src="/assets/screens/gritgateway-home-2026-12-15.webp" width="1440" height="900" alt="GritGateway home page with the headline Grades Measure Performance, We Measure Grit, and a photo of four young people outdoors.">
+            <figcaption>The GritGateway home page at gritgateway.com, loaded 15 December 2026.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img loading="lazy" src="/assets/screens/gritgateway-five-dimensions-2026-12-15.webp" width="1440" height="900" alt="GritGateway approach section with cards for lived experience, a 541-person study, and five-dimension auditable scoring.">
+            <figcaption>Five dimensions with auditable scoring. The 541-person study asked whether the Short Grit Scale measures fairly across cultures. The live page uses stronger validation language than I use here.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img loading="lazy" src="/assets/screens/gritgateway-institutions-2026-12-15.webp" width="1440" height="900" alt="GritGateway section on infrastructure for institutions that serve African students, with cohort dashboards.">
+            <figcaption>The institutions section: cohort dashboards for schools, NGOs, and foundations.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img loading="lazy" src="/assets/screens/gritgateway-ethics-2026-12-15.webp" width="1440" height="900" alt="GritGateway ethics page titled Our Commitment to Fairness and Transparency.">
+            <figcaption>The ethics page: explainable scoring, human review, and privacy. The product behind Log In is not shown.</figcaption>
+          </figure>
+        </div>
         <dl class="facts">
           <dt>Problem</dt>
-          <dd>Scholarship searches are full of scams and dead ends. I lost over $800 to scholarship scams. That money took me over a year and a half to save. The GritGateway site says roughly a third of African scholarship applications run into scams and dead ends. Grades miss the resilience it took to reach the exam room.</dd>
+          <dd>Scholarship searches are full of scams and dead ends. I lost over $800 to scholarship scams. That money took me over a year and a half to save. Grades miss the resilience it took to reach the exam room.</dd>
           <dt>What I built</dt>
-          <dd>I founded GritGateway and I work on it as AI product manager. It helps universities discover and verify high-potential students from Africa and beyond, and it helps students find real scholarships and mentorship. Opportunities on the site are verified, then matched to a profile. GritScore is the resilience measure. It scores five dimensions: Resourcefulness, Agency, Tenacity, Adaptive Growth, and Community Vision, with an auditable rubric. GritScore was tested for fairness across 541 people. The ethics page says high-potential candidates are flagged for a person to review, and that personal information is anonymized for research and is not sold. The public site is in English and French. As of November 2026, GritGateway had 1,000+ users in 36 countries.</dd>
+          <dd>I founded GritGateway and work on it as AI product manager. I am building AI-driven student assessment and verification tools that help U.S. universities identify, verify, and retain high-potential international students, starting with students from Africa and beyond. At the center is GritScore, a measure of applicant potential across five dimensions: Resourcefulness, Agency, Tenacity, Adaptive Growth, and Community Vision. I designed the scoring to be auditable, and high-potential candidates are flagged for a person to review. I also tested whether the standard Short Grit Scale measures fairly across cultures, in a study of 541 people. For students, GritGateway checks scholarship and fellowship listings and matches them to each profile. GritGateway launched in January 2026, and as of November 2026 it had 1,000+ users in 36 countries. The ethics page says personal information is anonymized for research and is not sold. The public site is in English and French.</dd>
           <dt>Stack</dt>
           <dd>Psychometric scoring, strict auditable rules for high-stakes scoring, and separate models for essay coaching and guidance. Bilingual web product, English and French.</dd>
           <dt>Links</dt>
@@ -436,10 +471,10 @@
           <figcaption>nepem.org, as it loaded. Nepem means life in Kenyang.</figcaption>
         </figure>
         <dl class="facts">
-          <dt>Problem</dt>
-          <dd>Kenyang is my mother tongue, the language of the Bayangi people of South West Cameroon. A model that speaks a hundred languages had never heard mine. A confident wrong answer is worse than silence, because a learner can memorize the invention.</dd>
+          <dt>How it started</dt>
+          <dd>I went to New York City and saw so many people speaking different languages as they interacted with the big screens in Times Square, Manhattan. Something struck me: large language models understand very few languages. Much of the big funding for AI and African languages goes to the most spoken ones, and my mother tongue, Kenyang, is not one of them. Kenyang is the language of the Bayangi people of Manyu Division, South West Cameroon, last measured, long ago, at about sixty-five thousand people. So how will communities like mine be represented in the digital era? Many young people there still speak it and are online on their phones.</dd>
           <dt>What I built</dt>
-          <dd>Nepem (Nɛpɛ́m) is a free tutor for Kenyang, and the start of work to bring Kenyang and other small African languages into AI. Much of what it knows comes from old books and articles, including the lexicon and orthography CABTAL produced. A native speaker checks a word before the tutor teaches it. When it does not know, it says so. The site has sentence building, recordings from real speakers, and games for two people. I used the $250 runner-up prize from the Syracuse University Libraries LaunchPad Ideas Fest to build it. As far as I know, Nepem is the first AI tutor for Kenyang.</dd>
+          <dd>That question became Nepem, which means life in Kenyang: a free talking AI tutor where speakers add words and voice recordings, and the community approves each one before learners see it. I built it with the $250 I won for 2nd place at the Syracuse University Libraries LaunchPad Ideas Fest 2026. Much of what it knows comes from old books and articles, including the lexicon and orthography CABTAL produced. A native speaker checks a word before the tutor teaches it. When it does not know, it says so. The site has sentence building, recordings from real speakers, and games for two people. As far as I know, Nepem is the first AI tutor for Kenyang.</dd>
           <dt>Stack</dt>
           <dd>The live site is nepem.org. Answers use OpenAI models, and the verified Kenyang material goes with each question. Recordings sit in Supabase and are not sent to the model. The kenyang_language repo is Python and Streamlit: hybrid retrieval, trust tiers, and a grammar spine. Apache 2.0.</dd>
           <dt>Links</dt>
@@ -520,11 +555,29 @@
       <article class="project" id="staycovered">
         <p class="project-kicker">07</p>
         <h3>StayCovered</h3>
+        <div class="shot-grid">
+          <figure class="shot">
+            <img loading="lazy" src="/assets/screens/staycovered-chat-2026-12-15.webp" width="1440" height="900" alt="StayCovered chat answering how many hours a month the 2027 NY Medicaid work rules require, with a list of official sources.">
+            <figcaption>The chat answers a question about the 2027 work rules and lists the official sources it used. Loaded 15 December 2026.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img loading="lazy" src="/assets/screens/staycovered-exemption-2026-12-15.webp" width="1440" height="900" alt="StayCovered exemption checker asking whether the user is pregnant or was pregnant in the last 12 months, with Yes, No, and I'm not sure buttons.">
+            <figcaption>StayCovered's exemption checker, question 1 of 14.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img loading="lazy" src="/assets/screens/staycovered-hours-2026-12-15.webp" width="1440" height="900" alt="StayCovered hours tracker showing work, volunteer, and training hours, with official sources cited.">
+            <figcaption>The hours tracker counts work, volunteer, and training hours, and cites its sources.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img loading="lazy" src="/assets/screens/staycovered-spanish-2026-12-15.webp" width="1440" height="900" alt="StayCovered in Spanish, showing the exemption checker, question 1 of 14.">
+            <figcaption>StayCovered in Spanish.</figcaption>
+          </figure>
+        </div>
         <dl class="facts">
           <dt>Problem</dt>
           <dd>New York Medicaid members can lose coverage over the 2027 work rules if the paperwork is hard to follow, and the official rules are long.</dd>
           <dt>What I built</dt>
-          <dd>StayCovered is a free, open-source helper in English and Spanish. It answers from cited official sources only: federal and New York State of Health documents. The app has a chat that explains what those sources say, an exemption checker, and an hours tracker. The chat does not decide whether someone is exempt. Built with IBM Bob, Granite, Granite Guardian, and Docling. The Hugging Face Space was asleep when I opened it, so there is no live screenshot here.</dd>
+          <dd>StayCovered is a free, open-source helper in English and Spanish. It answers from cited official sources only: federal and New York State of Health documents. The app has a chat that explains what those sources say, an exemption checker, and an hours tracker. The chat does not decide whether someone is exempt. Built with IBM Bob, Granite, Granite Guardian, and Docling. The live demo is the Hugging Face Space.</dd>
           <dt>Stack</dt>
           <dd>Python, FastAPI, Docling, Chroma, IBM watsonx, Granite, Granite Guardian. Apache 2.0. English and Spanish.</dd>
           <dt>Links</dt>
@@ -538,15 +591,21 @@
       <article class="project" id="ist691">
         <p class="project-kicker">08</p>
         <h3>IST 691 AI dog image detector</h3>
-        <figure class="shot">
-          <img loading="lazy" src="/assets/screens/ist691-space.webp" width="1600" height="860" alt="The IST 691 AI Dog Image Detector Space by Edouardagbor, loaded and running in a browser.">
-          <figcaption>The Space was running when I opened it. This crop stops above the group credit line.</figcaption>
-        </figure>
+        <div class="shot-grid">
+          <figure class="shot">
+            <img loading="lazy" src="/assets/screens/ist691-ai-golden-puppy-2026-12-15.webp" width="1440" height="900" alt="IST 691 AI dog detector, built for a project led by Edouard Ransome Agbor, showing an AI-generated golden puppy labeled AI-Generated Dog Image.">
+            <figcaption>An AI-generated golden puppy example, labeled AI-Generated Dog Image by ResNet-50. Raw P(AI) 1.000. Loaded 15 December 2026.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img loading="lazy" src="/assets/screens/ist691-american-shepherd-2026-12-15.webp" width="1440" height="900" alt="IST 691 AI dog detector showing a real American shepherd puppy labeled Real Dog Photo, with a Grad-CAM heatmap.">
+            <figcaption>A real American shepherd puppy example, labeled Real Dog Photo by ResNet-50. Raw P(AI) 0.031.</figcaption>
+          </figure>
+        </div>
         <dl class="facts">
           <dt>Problem</dt>
           <dd>Pet scams use AI-generated dog photos. Buyers usually see those photos after a screenshot, a resize, and another round of compression, which can hide the clues a detector uses.</dd>
           <dt>What I built</dt>
-          <dd>I led a group project for IST 691, Deep Learning in Practice, Fall 2026, at the Syracuse University School of Information Studies. We trained detectors to tell real dog photos from AI-generated ones, including after a marketplace-style compression pass. I published the AI half of the data: 6,620 dog images we generated with Stable Diffusion 1.5 (2,211), Stable Diffusion XL (2,209), and SDXL-Turbo (2,200), with prompts and seeds. That count includes 500 scam-style recompressed copies. The training balance in the repo is 6,120 generated images and 6,000 real Stanford Dogs photos, which we did not republish. On the clean test set, ResNet-50 reached 96.9% accuracy and EfficientNet-B0 reached 96.4%. On the compressed scam-style test, those two stayed at 91.6% and 91.7%. A CLIP linear probe was 97.3% on clean images and 85.6% after compression. This is a student prototype. A real result does not mean a listing is legitimate.</dd>
+          <dd>For IST 691 at the Syracuse iSchool, I led a group project that asks whether a model can tell real dog photos from AI-generated ones, even after social media compression. Fake puppy listings often use AI images. We built a set of 6,000 real dog photos and 6,120 AI-generated ones, trained four detectors, and tested them on clean and scam-style compressed images. On the clean test, ResNet-50 reached 96.9%, EfficientNet-B0 reached 96.4%, and a CLIP linear probe reached 97.3%. On the compressed test, those figures were 91.6%, 91.7%, and 85.6%. The live demo on Hugging Face shows a verdict, a probability bar, and a Grad-CAM heatmap. One known limit: the Space's own real corgi example was labeled AI-generated until simulated marketplace compression was turned on, and then both ResNet-50 and EfficientNet-B0 labeled it real. This is a student prototype. A real result does not mean a listing is legitimate.</dd>
           <dt>Stack</dt>
           <dd>PyTorch, timm (ResNet-50 and EfficientNet-B0), a CLIP linear probe, a small CNN, Grad-CAM, Gradio, and Google Colab. Stable Diffusion 1.5, SDXL, and SDXL-Turbo for the images.</dd>
           <dt>Links</dt>
@@ -613,7 +672,7 @@
         </article>
         <article class="card">
           <h3>Space: StayCovered</h3>
-          <p>Docker Space for the New York Medicaid helper. It was sleeping when I opened it, so I did not capture the app.</p>
+          <p>Docker Space for the New York Medicaid helper. It was running on 15 December 2026. The screenshots are on the StayCovered card.</p>
           <p><a href="https://huggingface.co/spaces/Edouardagbor/staycovered">Open the Space</a></p>
         </article>
       </div>
