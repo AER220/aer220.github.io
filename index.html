@@ -380,7 +380,7 @@
           <dt>Problem</dt>
           <dd>Cloud AI is often too slow for a factory floor, and sending the data off the machine is a privacy risk.</dd>
           <dt>What I built</dt>
-          <dd>Ed is my M.Sc. Smart Manufacturing dissertation at Aston University (2024 to 2025), supported by the Chevening Scholarship. It is a fully offline robotic assistant. A ROS 2 sense, think, act loop runs on one NVIDIA Jetson Orin NX (16 GB). A fast path answers from the local model. A grounded path uses retrieval over local documents such as safety manuals. The persona refused 100% of unsafe or out-of-scope commands in testing. The recorded 25-question run averaged 15.050 seconds and 21.835 W (peak average 24.832 W). The write-up's fast path target is under 6 seconds (p90). The retrieval path is slower, about 15 seconds mean. The center_tag visual servoing skill succeeded in 9 of 10 trials. The write-up says the on-device query was about 150 to 200 times cheaper than a cloud API and used no facility water.</dd>
+          <dd>Ed is my M.Sc. Smart Manufacturing dissertation at Aston University (2024 to 2025), supported by the Chevening Scholarship. It is a fully offline robotic assistant. A ROS 2 sense, think, act loop runs on one NVIDIA Jetson Orin NX (16 GB). A fast path answers from the local model. A grounded path uses retrieval over local documents such as safety manuals. Testing recorded a 100% refusal of unsafe or out-of-scope commands. The recorded 25-question run averaged 15.050 seconds and 21.835 W (peak average 24.832 W). The write-up's fast path target is under 6 seconds (p90). The retrieval path is slower, about 15 seconds mean. The center_tag visual servoing skill succeeded in 9 of 10 trials. The write-up says the on-device query was about 150 to 200 times cheaper than a cloud API and used no facility water.</dd>
           <dt>Stack</dt>
           <dd>ROS 2 Humble, NVIDIA Jetson Orin NX 16 GB, Yahboom DOFBOT Pro (6-DOF arm, used as 5+1 DOF), Orbbec RGB-D camera, MoveIt, Phi-3-mini Q4 through llama.cpp, local ChromaDB, Vosk, Piper, and a Jabra 510 speaker and microphone.</dd>
           <dt>Links</dt>
@@ -536,7 +536,45 @@
 
     <section class="wrap" id="robotics" aria-labelledby="robotics-title">
       <h2 id="robotics-title">Robotics and edge AI</h2>
-      <p>Ed is the edge assistant from my M.Sc. at Aston: ROS 2 on an NVIDIA Jetson, a 6-DOF arm, a depth camera, a local LLM, and MoveIt. On a 25-question safety suite it refused 100% of the unsafe prompts.</p>
+      <p>Ed is the offline assistant from my M.Sc. in Smart Manufacturing at Aston University. A ROS 2 sense-think-act loop runs on one NVIDIA Jetson Orin NX (16 GB), with a Yahboom DOFBOT Pro arm (6-DOF, used as 5+1 DOF), an Orbbec RGB-D camera, and MoveIt. On the 25-question suite, testing recorded a 100% refusal of unsafe or out-of-scope commands.</p>
+      <ul class="robot-grid">
+        <li>
+          <figure>
+            <img loading="lazy" src="/assets/photos/ed-robot-bench.webp" width="1280" height="730" alt="The Ed robot test bench built by Edouard Ransome Agbor: desktop arm, edge computer, monitor, and speaker.">
+            <figcaption>A photo of the final hardware setup, running on the NVIDIA Jetson Orin NX 16 GB. <a href="https://github.com/edouard-agbor/offline-edge-ai-robot">Source</a></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img loading="lazy" src="/assets/projects/ed-robot-arm-apriltag.webp" width="900" height="1600" alt="Edouard Ransome Agbor's Yahboom DOFBOT Pro arm on the bench, with AprilTag blocks and the Jetson.">
+            <figcaption>Yahboom DOFBOT Pro arm and the Orbbec RGB-D camera, used for AprilTag detection. <a href="https://github.com/edouard-agbor/offline-edge-ai-robot/blob/main/images/2p.jpeg">Source</a></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img loading="lazy" src="/assets/projects/ed-robot-setup-depth-view.webp" width="900" height="1600" alt="Edouard Ransome Agbor's Ed robot bench, with the arm, a depth view on the screen, and the Jetson setup.">
+            <figcaption>The Ed bench with the DOFBOT Pro arm and a live view on the screen. <a href="https://github.com/edouard-agbor/offline-edge-ai-robot/blob/main/images/1p.jpeg">Source</a></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img loading="lazy" src="/assets/projects/ed-robot-live-camera.webp" width="1600" height="1200" alt="Edouard Ransome Agbor with the Ed robot arm and a live camera view on the laptop.">
+            <figcaption>The Ed arm and a live camera view on the bench. <a href="https://github.com/edouard-agbor/offline-edge-ai-robot/blob/main/images/3p.jpeg">Source</a></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img loading="lazy" src="/assets/projects/ai-vision-stage3-phone-person.webp" width="1600" height="826" alt="Stage 3 frame from Edouard Ransome Agbor's AI vision pipeline: a person and a cell phone, with aligned depth.">
+            <figcaption>Stage 3: detection with 3D measurement. <a href="https://github.com/edouard-agbor/ai-vision/blob/main/screenshots/phone_person.png">Source</a></figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img loading="lazy" src="/assets/projects/ai-vision-stage2-color-depth.webp" width="1600" height="869" alt="Stage 2 frame from Edouard Ransome Agbor's AI vision pipeline: color next to colorized depth.">
+            <figcaption>Stage 2: depth stream and colorized depth. <a href="https://github.com/edouard-agbor/ai-vision/blob/main/screenshots/stage2_color_depth.png">Source</a></figcaption>
+          </figure>
+        </li>
+      </ul>
       <p>The COVID-19 handwashing machines are in the projects section. I installed the hardware, trained people, and maintained the machines.</p>
       <p>RoboVeil is the privacy piece of the same interest. The repository's first robot target is the Reachy Mini. The core is meant to run on the laptop that already drives the robots. A Jetson or a Pi camera is named as a later adapter. I have not published a timing for that.</p>
       <ul class="focus">

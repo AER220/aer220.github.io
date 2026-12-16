@@ -445,8 +445,32 @@ h3 {
   grid-template-columns: 1fr 1fr;
 }
 
+.robot-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0 0.4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.robot-grid li,
+.robot-grid figure {
+  margin: 0;
+}
+
+.robot-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  object-position: center;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
 .gallery figcaption,
 .maker-grid figcaption,
+.robot-grid figcaption,
 .shot figcaption {
   margin-top: 0.35rem;
   color: var(--muted);
@@ -592,7 +616,8 @@ h3 {
     grid-template-columns: 1fr 1fr;
   }
 
-  .maker-pair {
+  .maker-pair,
+  .robot-grid {
     grid-template-columns: 1fr;
   }
 
