@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.850 --> 00:00:05.420
+Teams already use AI in the browser for real work.
+
+2
+00:00:05.420 --> 00:00:10.310
+Robots now see and hear the people around them.
+
+3
+00:00:10.310 --> 00:00:19.055
+Sensitive client data leaves the device the moment you paste, or the moment a robot records.
+
+4
+00:00:19.055 --> 00:00:26.575
+The AI does not need the real name to write a good reply. It needs the meaning.
+
+5
+00:00:26.575 --> 00:00:32.625
+RoboVeil swaps private details for tags on your computer.
+
+6
+00:00:32.625 --> 00:00:38.570
+The AI works on the tags. The real words come back only on your screen.
+
+7
+00:00:38.570 --> 00:00:44.890
+This release is the first piece: a free, open source browser extension.
+
+8
+00:00:44.890 --> 00:00:49.830
+It helps meet privacy and IRB requirements.
+
+9
+00:00:49.830 --> 00:00:55.130
+Here is a demo inbox. Jane wants to reschedule.
+
+10
+00:00:55.130 --> 00:00:59.175
+I ask ChatGPT for a polite reply.
+
+11
+00:00:59.175 --> 00:01:04.545
+What the AI received is tags. What you see is the real reply.
+
+12
+00:01:04.545 --> 00:01:09.090
+Make it shorter, and confirm Friday at 2 PM.
+
+13
+00:01:09.090 --> 00:01:13.035
+Still useful. Still nothing private sent.
+
+14
+00:01:13.035 --> 00:01:19.200
+Turn Show real values off. Click a chip to reveal one detail.
+
+15
+00:01:19.200 --> 00:01:27.025
+Download it from the RoboVeil page. Unzip, load it in Chrome, pin it. About a minute.
+
+16
+00:01:27.025 --> 00:01:35.390
+It works in browser AI chats like ChatGPT, and also Gemini, Claude, and webmail prompts.
+
+17
+00:01:35.390 --> 00:01:42.060
+Next we build for ROS 2, tested first on Reachy Mini.
+
+18
+00:01:42.060 --> 00:01:46.810
+Try it. Star it on GitHub. Tell us what your team needs.
