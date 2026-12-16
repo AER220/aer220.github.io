@@ -491,6 +491,10 @@ h3 {
   border: 1px solid var(--line);
 }
 
+.entry.cred {
+  grid-template-columns: 1fr;
+}
+
 .entry {
   display: grid;
   grid-template-columns: minmax(0, 220px) minmax(0, 1fr);

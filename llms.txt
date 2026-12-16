@@ -30,6 +30,20 @@ Human-centered AI, edge AI, ROS 2, sensor fusion, NVIDIA Jetson, computer vision
 
 - Automatic handwashing machines for COVID-19, Cameroon (2019 to 2020): electronic, sensor-based, microcontroller-driven machines in indoor and outdoor models. I built a small fabrication line for the indoor version, deployed them, installed the hardware, trained people, and maintained them at ENSAI, University of Ngaoundere.
 
+## Certifications
+
+Full list with verify links: https://aer220.github.io/recognition/#certifications
+
+- AI Product Manager Foundations, Product Faculty, issued December 6, 2026. Credential ID PF-AIPMF-26-00156. The verify page shows an exam score of 100%. https://lms.productfaculty.com/verify/agbor-edouard-00156
+- Introduction to Agent Skills, Anthropic, June 2026. Credential ID fguz7rdxjjak. https://verify.skilljar.com/c/fguz7rdxjjak
+- AI Fluency: Framework and Foundations, Anthropic, May 2026. Credential ID gjzowqjykws3. https://verify.skilljar.com/c/gjzowqjykws3
+- Claude 101, Anthropic, May 2026. Credential ID w2ecy4xnarq3. https://verify.skilljar.com/c/w2ecy4xnarq3
+- Claude Code 101, Anthropic, May 2026. Credential ID 9zn3c8w8bq83. https://verify.skilljar.com/c/9zn3c8w8bq83
+- CMI Level 7 Award in Strategic Management and Leadership Practice, Chartered Management Institute, through Aston Business School, December 2024. Credential ID P05183870.
+- Foundation Chartered Manager, Chartered Management Institute. The verification page shows this badge as valid. https://www.managers.org.uk/digital-badge-verification/?bg=71392&eid=57388&user=QfSTYqEfBidCnmtwn_L3-7bp_7T_z1pqpVNu2_2mP0Y
+- 3D Object Modeling, AUF. No date and no public verify page.
+- The University Diploma of Technology (DUT), Mechanical Engineering and Production, stays under education. IUT, University of Ngaoundere. No date and no public verify page.
+
 ## Recognition
 
 Full list with source links: https://aer220.github.io/recognition/ and https://aer220.github.io/llms-full.txt
@@ -43,7 +57,6 @@ Full list with source links: https://aer220.github.io/recognition/ and https://a
 - Whitman Orange Tank, November 6, 2026, finalist, $2,000 special award
 - LaunchPad Ideas Fest, September 16, 2026, runner-up, $250, which funded Nepem
 - No Experience Necessary Challenge, October 9, 2026, $500 grant, one of 195 recipients
-- Foundation Chartered Manager (CMI)
 - CRTV (national television, Cameroon): interview on GritGateway and the future of African talent. https://www.youtube.com/watch?v=XomX3UdZRSk
 
 Share page: https://aer220.github.io/share/

@@ -15,8 +15,18 @@ I am from Bachou Ntai, near Mamfe, in South West Cameroon. Kenyang is my mother 
 - M.S. Applied Human-Centered AI, Syracuse University School of Information Studies, expected May 2027.
 - M.Sc. Smart Manufacturing, Aston University, United Kingdom, 2024 to 2025. Chevening Scholar, 2025. Chevening is the UK government's international scholarship program.
 - M.Eng, Industrial Maintenance and Production Engineering, National School of Agro-Industrial Sciences (ENSAI), University of Ngaoundere, completed in 2021. Source: public CV at https://us.bold.pro/my/edouardransome-agbor and the LinkedIn education entry. LinkedIn's school widget points at a French ENSAI in Bruz. That is a different school. The Cameroon ENSAI is the one named on the CV and on the handwashing slide.
-- CMI Level 7 Award in Strategic Management and Leadership Practice, Aston Business School and the Chartered Management Institute, issued December 2024. Foundation Chartered Manager.
-- DUT in mechanical engineering and production, University Institute of Technology, University of Ngaoundere.
+- University Diploma of Technology (DUT), Mechanical Engineering and Production, University Institute of Technology (IUT), University of Ngaoundere. A bachelor-level STEM diploma. No date and no public verify page.
+
+## Certifications
+
+- AI Product Manager Foundations, Product Faculty, issued December 6, 2026. Credential ID PF-AIPMF-26-00156. The verify page shows an exam score of 100%. https://lms.productfaculty.com/verify/agbor-edouard-00156
+- Introduction to Agent Skills, Anthropic, June 2026. Credential ID fguz7rdxjjak. https://verify.skilljar.com/c/fguz7rdxjjak
+- AI Fluency: Framework and Foundations, Anthropic, May 2026. Credential ID gjzowqjykws3. https://verify.skilljar.com/c/gjzowqjykws3
+- Claude 101, Anthropic, May 2026. Credential ID w2ecy4xnarq3. https://verify.skilljar.com/c/w2ecy4xnarq3
+- Claude Code 101, Anthropic, May 2026. Credential ID 9zn3c8w8bq83. https://verify.skilljar.com/c/9zn3c8w8bq83
+- CMI Level 7 Award in Strategic Management and Leadership Practice, Chartered Management Institute, through Aston Business School, December 2024. Credential ID P05183870.
+- Foundation Chartered Manager, Chartered Management Institute. The verification page shows this badge as valid. https://www.managers.org.uk/digital-badge-verification/?bg=71392&eid=57388&user=QfSTYqEfBidCnmtwn_L3-7bp_7T_z1pqpVNu2_2mP0Y
+- 3D Object Modeling, AUF. No date and no public verify page.
 
 ## Projects
 
