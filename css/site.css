@@ -532,6 +532,12 @@ h3 {
   margin: 0 0 1rem;
 }
 
+.shot a,
+.robot-grid a {
+  display: block;
+  color: inherit;
+}
+
 .shot img {
   width: 100%;
   height: auto;
@@ -539,6 +545,11 @@ h3 {
   object-fit: contain;
   background: var(--surface);
   border: 1px solid var(--line);
+}
+
+.project > .actions,
+.card .actions {
+  margin-top: 0.2rem;
 }
 
 .entry.cred {
